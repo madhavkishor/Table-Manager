@@ -1,87 +1,124 @@
-Table-Manager
+# 🧮 Table Manager
 
-A dynamic, interactive data table with CRUD and export functionality. 
-GitHub
+A simple and powerful **Table Management App** built with **React**, allowing users to **add, edit, delete, and export data** efficiently.  
+This project demonstrates clean UI, component reusability, and CRUD functionality — ideal for managing tabular data dynamically.
 
-Features
+---
 
-Create, Read, Update, Delete (CRUD) operations on table rows
+## 🚀 Features
 
-Export data (e.g., to CSV, Excel)
+- ✅ Create, Read, Update, and Delete (CRUD) table rows  
+- 🔍 Sort and filter table data  
+- 📤 Export data (CSV / Excel)  
+- 💾 Local data storage support  
+- 🧱 Modular React component structure  
+- 🎨 Modern and responsive UI design  
 
-Interactive UI with sorting, filtering, pagination
+---
 
-Built using modern stack (TypeScript, React/Next.js, etc.)
+## 🛠️ Tech Stack
 
-Customizable theme and component structure
+| Category | Technology |
+|-----------|-------------|
+| Frontend | React.js / Next.js |
+| Language | JavaScript / TypeScript |
+| Styling | CSS / Tailwind / Styled Components |
+| Data Handling | useState, useEffect hooks |
+| Export Utility | CSV / XLSX libraries |
 
-Tech Stack
-Layer	Technologies
-Front-end	React / Next.js, TypeScript
-Components	Custom hooks, theme management
-Styles	CSS / CSS-in-JS (depending on theme)
-Data export	CSV/Excel export functionality
-Installation
+---
+
+## 📂 Project Structure
+
+```
+
+Table-Manager/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Table.jsx
+│   │   ├── TableRow.jsx
+│   │   └── TableControls.jsx
+│   ├── hooks/
+│   ├── styles/
+│   ├── App.jsx
+│   └── index.js
+├── package.json
+└── README.md
+
+````
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these simple steps to run the project locally:
+
+```bash
+# Clone the repository
 git clone https://github.com/madhavkishor/Table-Manager.git
+
+# Navigate to project directory
 cd Table-Manager
+
+# Install dependencies
 npm install
 
-Usage
+# Start the development server
+npm start
+````
 
-Start the development server:
+Then open **[http://localhost:3000](http://localhost:3000)** in your browser 🚀
 
-npm run dev
+---
 
+## 🧰 Usage Guide
 
-Open your browser at http://localhost:3000 (or whatever port is configured).
+1. Click **“Add Row”** to insert a new record.
+2. Edit or delete records directly from the table.
+3. Use the **Export** button to download data as CSV/Excel.
+4. Customize column names, data types, and table theme as per your needs.
 
-Use the table UI to add, edit, delete rows, and export your data.
+---
 
-Customize components or theme via the /components and /theme directories.
+## 🧑‍💻 Future Enhancements
 
-Structure overview
-/app
-/components
-/hooks
-/theme
-/types
-next.config.js
-package.json
-tsconfig.json
+* 🔗 Connect with a backend (Node.js + PostgreSQL or Firebase)
+* 🧾 Pagination and advanced filtering
+* 🌙 Dark/Light mode toggle
+* 🧠 Integration with AI data cleaning tools
 
+---
 
-/components — contains reusable UI components for the table and its controls
+## 🤝 Contributing
 
-/hooks — custom React hooks to manage state, data operations
+Contributions are always welcome!
 
-/theme — theming files for styling and customization
+1. Fork this repository
+2. Create your feature branch
 
-/types — TypeScript type definitions
+   ```bash
+   git checkout -b feature/new-feature
+   ```
+3. Commit your changes and push
 
-/app — main application logic and pages
+   ```bash
+   git commit -m "Add new feature"
+   git push origin feature/new-feature
+   ```
+4. Open a Pull Request 🚀
 
-Customization
+---
 
-Modify theme files under /theme to adjust colours, typography, spacing
+## 🧾 License
 
-Add or remove columns by editing the table component and types in /types
+This project is open-source and available under the **MIT License**.
 
-Replace the export logic if you need other formats (PDF, JSON)
+---
 
-Extend CRUD operations to integrate with a backend or API
+## 📬 Contact
 
-Contribution
+**Author:** [Madhav Kishor](https://github.com/madhavkishor)
+**GitHub:** [https://github.com/madhavkishor/Table-Manager](https://github.com/madhavkishor/Table-Manager)
 
-Contributions are welcome!
-
-Fork the repository
-
-Create a new branch (git checkout -b feature-youroption)
-
-Make your changes, ensure types and linting pass
-
-Submit a pull request
-
-License
-
-This project is open-source. (Check the repository for a LICENSE file to see which license applies.)
+> Made with ❤️ by Madhav Kishor
